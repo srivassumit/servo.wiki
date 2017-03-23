@@ -1,5 +1,9 @@
 ## Setting up the environment
 
+#### Installing Rust
+``` sh
+curl -sf -L https://static.rust-lang.org/rustup.sh | sh
+```
 #### For Debian-based Linuxes
 
 ``` sh
