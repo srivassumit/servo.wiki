@@ -4,7 +4,8 @@
 ``` sh
 curl -sf -L https://static.rust-lang.org/rustup.sh | sh
 ```
-#### For Debian-based Linuxes
+
+#### Other dependencies (For Debian-based Linuxes)
 
 ``` sh
 sudo apt install git curl freeglut3-dev autoconf \
